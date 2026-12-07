@@ -4,11 +4,10 @@
 - **Orca Parse example**: There are other two python files which show how an orca example is parsed (run_nomad_parse.py and convert_to_json_ld.py). 
 - **Jupyter Examples**: The jupyter notebooks show the code interactively for different DFT codes. This includes using nomad for getting the formula from the system data in the outputs (generating: Hill, Hill Reduced and IUPAC).
 
-nomad_use.ipynb: the same code as the orca parse example. 
-nomad_use_gaussian.ipynb: parsing a gaussian output.
-nomad_use_qe.ipynb: parsing a Quantum Expresso outputs.
+- nomad_use.ipynb: the same code as the orca parse example. 
+- nomad_use_gaussian.ipynb: parsing a gaussian output.
+- nomad_use_qe.ipynb: parsing a Quantum Expresso outputs.
 
----
 ## Next steps
 
 Organise additional metadata and add it to the nomad output. 
