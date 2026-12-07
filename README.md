@@ -3,10 +3,9 @@
 - **Nomad tutorial**: The python files are examples directly from (NOMAD)[https://fairmat-nfdi.github.io/nomad-simulations/tutorials/standalone_schema_tutorial/] (ex_*.py). 
 - **Orca Parse example**: There are other two python files which show how an orca example is parsed (run_nomad_parse.py and convert_to_json_ld.py). 
 - **Jupyter Examples**: The jupyter notebooks show the code interactively for different DFT codes. This includes using nomad for getting the formula from the system data in the outputs (generating: Hill, Hill Reduced and IUPAC).
-
-- nomad_use.ipynb: the same code as the orca parse example. 
-- nomad_use_gaussian.ipynb: parsing a gaussian output.
-- nomad_use_qe.ipynb: parsing a Quantum Expresso outputs.
+    - nomad_use.ipynb: the same code as the orca parse example. 
+    - nomad_use_gaussian.ipynb: parsing a gaussian output.
+    - nomad_use_qe.ipynb: parsing a Quantum Expresso outputs.
 
 ## Next steps
 
@@ -24,7 +23,6 @@ These issues are actively being discussed for the DFT Data working group of the 
 
 We need to prepare for creating a community for publishing data on the PSDI invenio repository. Aileen and Andrew gave us a basic guide about the essential data and which parts can be customised to support the DFT community.
 
----
 
 ## Setup
 The file requirements.txt can be used to restore the files needed to run the examples and the notebook
