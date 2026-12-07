@@ -1,0 +1,795 @@
+{
+  "x_qe_program_name": "PWSCF",
+  "x_qe_input_filename": "uspp1.in",
+  "x_qe_profile_caller": [
+    "",
+    "",
+    "",
+    "",
+    "init_run",
+    "init_run",
+    "electrons",
+    "electrons",
+    "electrons",
+    "electrons",
+    "electrons",
+    "c_bands",
+    "c_bands",
+    "sum_band",
+    "sum_band",
+    "*egterg",
+    "*egterg",
+    "*egterg",
+    "*egterg",
+    "h_psi",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "x_qe_profile_category": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "General",
+    "General",
+    "General",
+    "General",
+    ""
+  ],
+  "x_qe_profile_function": [
+    "init_run",
+    "electrons",
+    "forces",
+    "stress",
+    "wfcinit",
+    "potinit",
+    "c_bands",
+    "sum_band",
+    "v_of_rho",
+    "newd",
+    "mix_rho",
+    "init_us_2",
+    "regterg",
+    "sum_band:bec",
+    "addusdens",
+    "h_psi",
+    "s_psi",
+    "g_psi",
+    "rdiaghg",
+    "add_vuspsi",
+    "calbec",
+    "fft",
+    "fftw",
+    "davcio",
+    "PWSCF"
+  ],
+  "x_qe_profile_cputime": [
+    0.85,
+    5.18,
+    0.19,
+    0.82,
+    0.07,
+    0.29,
+    0.9,
+    1.18,
+    2.25,
+    0.89,
+    0.23,
+    0.14,
+    0.82,
+    0.0,
+    0.77,
+    0.76,
+    0.0,
+    0.02,
+    0.01,
+    0.0,
+    0.02,
+    1.21,
+    0.8,
+    0.0,
+    7.1
+  ],
+  "x_qe_profile_walltime": [
+    0.74,
+    3.45,
+    0.12,
+    0.35,
+    0.05,
+    0.26,
+    0.7,
+    0.62,
+    1.88,
+    0.3,
+    0.16,
+    0.03,
+    0.67,
+    0.0,
+    0.32,
+    0.69,
+    0.0,
+    0.01,
+    0.0,
+    0.0,
+    0.01,
+    1.13,
+    0.73,
+    0.0,
+    4.71
+  ],
+  "x_qe_profile_ncalls": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    8,
+    8,
+    9,
+    9,
+    8,
+    17,
+    8,
+    8,
+    8,
+    24,
+    24,
+    15,
+    23,
+    24,
+    37,
+    124,
+    112,
+    1,
+    0
+  ],
+  "clean_end": true,
+  "x_qe_section_parallel": [
+    {
+      "m_def": "electronicparsers.quantumespresso.metainfo.quantum_espresso.x_qe_section_parallel",
+      "x_qe_nthreads": 4,
+      "x_qe_nproc": 4
+    }
+  ],
+  "x_qe_section_compile_options": [
+    {
+      "m_def": "electronicparsers.quantumespresso.metainfo.quantum_espresso.x_qe_section_compile_options",
+      "x_qe_ntypx": 10,
+      "x_qe_npk": 40000,
+      "x_qe_lmaxx": 3,
+      "x_qe_compile_parallel_version": "Serial multi-threaded"
+    }
+  ],
+  "program": {
+    "name": "Quantum Espresso",
+    "version": "5.2.1 (svn rev. 11920)"
+  },
+  "time_run": {
+    "date_end": 1451140881.0,
+    "date_start": 1451140876.0
+  },
+  "method": [
+    {
+      "x_qe_gamma_algorithms": true,
+      "x_qe_sticks_sum_dense": 3181,
+      "x_qe_sticks_sum_smooth": 3181,
+      "x_qe_sticks_sum_PW": 793,
+      "x_qe_sticks_sum_G_dense": 135043,
+      "x_qe_sticks_sum_G_smooth": 135043,
+      "x_qe_sticks_sum_G_PW": 16879,
+      "x_qe_potential_mixing_beta": 0.7,
+      "x_qe_potential_mixing_iterations": 8,
+      "x_qe_potential_mixing_scheme": "plain",
+      "x_qe_xc_functional_shortname": "PBE",
+      "x_qe_xc_functional_num": "1  4  3  4 0 0",
+      "x_qe_xc_iexch_name": "sla",
+      "x_qe_xc_icorr_name": "pw",
+      "x_qe_xc_igcx_name": "pbx",
+      "x_qe_xc_igcc_name": "pbc",
+      "x_qe_xc_iexch_comment": "Slater (alpha=2/3)",
+      "x_qe_xc_icorr_comment": "Perdew-Wang",
+      "x_qe_xc_igcx_comment": "Perdew-Burke-Ernzenhof exch",
+      "x_qe_xc_igcc_comment": "Perdew-Burke-Ernzenhof corr",
+      "x_qe_xc_iexch": 1,
+      "x_qe_xc_icorr": 4,
+      "x_qe_xc_igcx": 3,
+      "x_qe_xc_igcc": 4,
+      "x_qe_allocated_array_name": [
+        "Kohn-Sham Wavefunctions",
+        "NL pseudopotentials",
+        "Each V/rho on FFT grid",
+        "Each G-vector array",
+        "G-vector shells"
+      ],
+      "x_qe_allocated_array_size": [
+        4362076.16,
+        10821304.32,
+        33554432.0,
+        4362076.16,
+        83886.08
+      ],
+      "x_qe_allocated_array_dimensions": [
+        "8440,    4",
+        "8440,   10",
+        "262144",
+        "67522",
+        "847"
+      ],
+      "x_qe_temporary_array_name": [
+        "Auxiliary wavefunctions",
+        "Each subspace H/S matrix",
+        "Each <psi_i|beta_j> matrix",
+        "Arrays for rho mixing"
+      ],
+      "x_qe_temporary_array_size": [
+        8640266.24,
+        0.0,
+        0.0,
+        268435456.0
+      ],
+      "x_qe_temporary_array_dimensions": [
+        "8440,   16",
+        "16,   16",
+        "10,    4",
+        "262144,    8"
+      ],
+      "x_qe_starting_potential": "superposition of free atoms",
+      "x_qe_starting_charge_negative": -0.058528,
+      "x_qe_starting_charge_negative_up": 0.05853,
+      "x_qe_starting_charge_negative_down": 0.0,
+      "x_qe_starting_charge": 7.99998,
+      "x_qe_starting_charge_renormalized": 8.0,
+      "x_qe_starting_wfc": "are    6 randomized atomic wfcs",
+      "x_qe_time_setup_cpu1_end": 0.8,
+      "x_qe_per_process_mem": 284373811.2,
+      "dft": {
+        "xc_functional": {
+          "name": "GGA_C_PBE+GGA_X_PBE",
+          "exchange": [
+            {
+              "name": "GGA_X_PBE"
+            }
+          ],
+          "correlation": [
+            {
+              "name": "GGA_C_PBE"
+            }
+          ]
+        }
+      },
+      "k_mesh": {
+        "dimensionality": 3,
+        "n_points": 1,
+        "points": {
+          "re": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "im": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        }
+      },
+      "electronic": {
+        "n_spin_channels": 1,
+        "n_electrons": 8.0,
+        "method": "DFT",
+        "smearing": {}
+      },
+      "scf": {
+        "threshold_energy_change": 2.1798723611029886e-24
+      },
+      "atom_parameters": [
+        {
+          "x_qe_pp_idx": 1,
+          "x_qe_pp_label": "ox",
+          "x_qe_pp_filename": "/home/fs395/scratch/QE/espresso/pseudo/O_US.van",
+          "x_qe_pp_type": "Ultrasoft",
+          "x_qe_pp_md5sum": "7e325307d184e51bd80757047dcf04f9",
+          "x_qe_pp_comment": "Generated by Vanderbilt code, v. 7.3.2",
+          "x_qe_pp_report_version": "7   3   2",
+          "x_qe_pp_report_contents": "-----------------------------------------------------------\n    |  oxygen              PBE                  exchange-corr  |\n    |  z =   8.    zv( 1) =   6.    exfact =   5.00000         |\n    |  ifpcor =  0           atomic energy = -31.58351 Ry      |\n    |  index    orbital      occupation    energy              |\n    |    1        200           2.00       -1.76               |\n    |    2        210           4.00       -0.66               |\n    |  rinner =  0.7000  0.7000  0.7000                        |\n    |    new generation scheme:                                |\n    |    nbeta =  4     kkbeta =  519     rcloc =    1.0000    |\n    |    ibeta    l     epsilon   rcut                         |\n    |      1       0      -1.76   1.20                         |\n    |      2       0      -0.66   1.20                         |\n    |      3       1      -1.76   1.20                         |\n    |      4       1      -0.66   1.20                         |\n    ",
+          "x_qe_pp_valence": 6.0,
+          "x_qe_pp_weight": 1.0,
+          "x_qe_pp_ncoefficients": 8,
+          "x_qe_rinner": "0.700 0.700 0.700",
+          "x_qe_kind_mass": 16.0,
+          "x_qe_pp_ndmx": 737,
+          "x_qe_pp_nbeta": 4,
+          "x_qe_pp_l_idx": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "x_qe_pp_l": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "n_valence_electrons": 6.0,
+          "label": "O"
+        },
+        {
+          "x_qe_pp_idx": 2,
+          "x_qe_pp_label": "hy",
+          "x_qe_pp_filename": "/home/fs395/scratch/QE/espresso/pseudo/H_US.van",
+          "x_qe_pp_type": "Ultrasoft",
+          "x_qe_pp_md5sum": "a9a9bfe98ff56cf4de197d71fc46bb44",
+          "x_qe_pp_comment": "Generated by Vanderbilt code, v. 7.3.2",
+          "x_qe_pp_report_version": "7   3   2",
+          "x_qe_pp_report_contents": "-----------------------------------------------------------\n    |  hydrogen            PBE                  exchange-corr  |\n    |  z =   1.    zv( 2) =   1.    exfact =   5.00000         |\n    |  ifpcor =  0           atomic energy =  -0.91772 Ry      |\n    |  index    orbital      occupation    energy              |\n    |    1        100           1.00       -0.48               |\n    |  rinner =  0.5000                                        |\n    |    new generation scheme:                                |\n    |    nbeta =  1     kkbeta =  271     rcloc =    0.6000    |\n    |    ibeta    l     epsilon   rcut                         |\n    |      1       0      -0.48   0.80                         |\n    ",
+          "x_qe_pp_valence": 1.0,
+          "x_qe_pp_weight": 1.0,
+          "x_qe_pp_ncoefficients": 8,
+          "x_qe_rinner": "0.500",
+          "x_qe_kind_mass": 2.0,
+          "x_qe_pp_ndmx": 399,
+          "x_qe_pp_nbeta": 1,
+          "x_qe_pp_l_idx": [
+            1
+          ],
+          "x_qe_pp_l": [
+            0
+          ],
+          "n_valence_electrons": 1.0,
+          "label": "H"
+        }
+      ],
+      "electrons_representation": [
+        {
+          "type": "plane waves",
+          "scope": [
+            "wavefunction"
+          ],
+          "basis_set": [
+            {
+              "type": "plane waves",
+              "scope": [
+                "valence"
+              ],
+              "cutoff": 5.449680902757472e-17
+            }
+          ]
+        },
+        {
+          "type": "plane waves",
+          "scope": [
+            "density"
+          ],
+          "basis_set": [
+            {
+              "type": "plane waves",
+              "scope": [
+                "valence"
+              ],
+              "cutoff": 2.1798723611029887e-16
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "system": [
+    {
+      "x_qe_ibrav": 1,
+      "x_qe_alat": 1.0583544210877657e-09,
+      "x_qe_cell_volume": 1.1854776893637894e-27,
+      "x_qe_number_of_species": 2,
+      "x_qe_number_of_states": 4,
+      "x_qe_celldm": [
+        1.0583544210877657e-09,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "x_qe_reciprocal_cell": [
+        [
+          5936749714.4499035,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          5936749714.4499035,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          5936749714.4499035
+        ]
+      ],
+      "x_qe_nsymm": 4,
+      "x_qe_symm_inversion": false,
+      "x_qe_nk": 1,
+      "x_qe_k_info_ik": [
+        1
+      ],
+      "x_qe_k_info_vec": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "x_qe_k_info_wk": [
+        2.0
+      ],
+      "x_qe_dense_g_vectors": 67522,
+      "x_qe_dense_FFT_grid": [
+        64,
+        64,
+        64
+      ],
+      "atoms": {
+        "labels": [
+          "O",
+          "H",
+          "H"
+        ],
+        "positions": [
+          [
+            5.291772105438828e-10,
+            5.291772105438828e-10,
+            5.291772105438828e-10
+          ],
+          [
+            6.208571622706104e-10,
+            5.120159936059448e-10,
+            5.291772105438828e-10
+          ],
+          [
+            5.120159936059448e-10,
+            6.208571622706104e-10,
+            5.291772105438828e-10
+          ]
+        ],
+        "lattice_vectors": [
+          [
+            1.0583544210877657e-09,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0583544210877657e-09,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0583544210877657e-09
+          ]
+        ],
+        "periodic": [
+          true,
+          true,
+          true
+        ]
+      }
+    }
+  ],
+  "calculation": [
+    {
+      "system_ref": "#/run/0/system/0",
+      "method_ref": "#/run/0/method/0",
+      "time_calculation": 4.2,
+      "time_physical": 4.2,
+      "x_qe_energy_total_harris_foulkes_estimate": -7.497484317003832e-17,
+      "x_qe_energy_total_accuracy_estimate": 8.719489444411955e-26,
+      "x_qe_energy_decomposition_name": [
+        "one-electron contribution",
+        "hartree contribution",
+        "xc contribution",
+        "ewald contribution"
+      ],
+      "x_qe_energy_decomposition_value": [
+        -1.4215931981581513e-16,
+        7.422899748744506e-17,
+        -1.848590681985888e-17,
+        1.1441385978170149e-17
+      ],
+      "x_qe_convergence_iterations": 8,
+      "x_qe_exx_refine": false,
+      "x_qe_output_datafile": "pwscf.save",
+      "x_qe_force_total": 8.889623854264145e-09,
+      "x_qe_force_total_scf_correction": 6.096655392843839e-12,
+      "energy": {
+        "highest_occupied": -1.1544483736286998e-18,
+        "total": {
+          "value": -7.497484319183703e-17
+        }
+      },
+      "forces": {
+        "total": {
+          "value_raw": [
+            [
+              -4.2550860680933095e-09,
+              -4.2550860680933095e-09,
+              0.0
+            ],
+            [
+              4.612901244472977e-09,
+              -3.578151763796678e-10,
+              0.0
+            ],
+            [
+              -3.578151763796678e-10,
+              4.612901244472977e-09,
+              0.0
+            ]
+          ]
+        }
+      },
+      "stress": {
+        "total": {
+          "value": [
+            [
+              210000000.0,
+              -103000000.0,
+              0.0
+            ],
+            [
+              -103000000.0,
+              210000000.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              -168000000.0
+            ]
+          ]
+        }
+      },
+      "eigenvalues": [
+        {
+          "x_qe_eigenvalues_number_of_planewaves": [
+            8440
+          ],
+          "kpoints": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ],
+          "energies": [
+            [
+              [
+                -4.0858708520268e-18,
+                -2.18149166132172e-18,
+                -1.42427094056064e-18,
+                -1.1544483736286998e-18
+              ]
+            ]
+          ]
+        }
+      ],
+      "thermodynamics": [
+        {
+          "pressure": 84000000.0
+        }
+      ],
+      "scf_iteration": [
+        {
+          "time_calculation": 1.2,
+          "time_physical": 1.2,
+          "x_qe_iteration_number": 1,
+          "x_qe_iteration_ecutwfc": 5.449680902757472e-17,
+          "x_qe_iteration_beta": 0.7,
+          "x_qe_iteration_charge_negative_up": 0.06505,
+          "x_qe_iteration_charge_negative_down": 0.0,
+          "x_qe_energy_total_harris_foulkes_estimate_iteration": -7.531723227759843e-17,
+          "x_qe_energy_total_accuracy_estimate_iteration": 1.0994526313311255e-18,
+          "energy": {
+            "total": {
+              "value": -7.451317031334502e-17
+            }
+          },
+          "x_qe_section_scf_diagonalization": [
+            {
+              "m_def": "electronicparsers.quantumespresso.metainfo.quantum_espresso.x_qe_section_scf_diagonalization",
+              "x_qe_scf_diagonalization_algorithm": "davidson",
+              "x_qe_scf_diagonalization_ethr": 0.01,
+              "x_qe_scf_diagonalization_iteration_avg": 2.0
+            }
+          ]
+        },
+        {
+          "time_calculation": 0.5,
+          "time_physical": 1.7,
+          "x_qe_iteration_number": 2,
+          "x_qe_iteration_ecutwfc": 5.449680902757472e-17,
+          "x_qe_iteration_beta": 0.7,
+          "x_qe_iteration_charge_negative_up": 0.05858,
+          "x_qe_iteration_charge_negative_down": 0.0,
+          "x_qe_energy_total_harris_foulkes_estimate_iteration": -7.52790687943994e-17,
+          "x_qe_energy_total_accuracy_estimate_iteration": 1.1562347749446333e-18,
+          "energy": {
+            "total": {
+              "value": -7.472871683356749e-17
+            }
+          },
+          "x_qe_section_scf_diagonalization": [
+            {
+              "m_def": "electronicparsers.quantumespresso.metainfo.quantum_espresso.x_qe_section_scf_diagonalization",
+              "x_qe_scf_diagonalization_algorithm": "davidson",
+              "x_qe_scf_diagonalization_ethr": 0.0063,
+              "x_qe_scf_diagonalization_iteration_avg": 3.0
+            }
+          ]
+        },
+        {
+          "time_calculation": 0.40000000000000013,
+          "time_physical": 2.1,
+          "x_qe_iteration_number": 3,
+          "x_qe_iteration_ecutwfc": 5.449680902757472e-17,
+          "x_qe_iteration_beta": 0.7,
+          "x_qe_iteration_charge_negative_up": 0.06772,
+          "x_qe_iteration_charge_negative_down": 0.0,
+          "x_qe_energy_total_harris_foulkes_estimate_iteration": -7.497706110297083e-17,
+          "x_qe_energy_total_accuracy_estimate_iteration": 1.4531268945072244e-20,
+          "energy": {
+            "total": {
+              "value": -7.497010532645507e-17
+            }
+          },
+          "x_qe_section_scf_diagonalization": [
+            {
+              "m_def": "electronicparsers.quantumespresso.metainfo.quantum_espresso.x_qe_section_scf_diagonalization",
+              "x_qe_scf_diagonalization_algorithm": "davidson",
+              "x_qe_scf_diagonalization_ethr": 0.0063,
+              "x_qe_scf_diagonalization_iteration_avg": 2.0
+            }
+          ]
+        },
+        {
+          "time_calculation": 0.3999999999999999,
+          "time_physical": 2.5,
+          "x_qe_iteration_number": 4,
+          "x_qe_iteration_ecutwfc": 5.449680902757472e-17,
+          "x_qe_iteration_beta": 0.7,
+          "x_qe_iteration_charge_negative_up": 0.06614,
+          "x_qe_iteration_charge_negative_down": 0.0,
+          "x_qe_energy_total_harris_foulkes_estimate_iteration": -7.497561275217667e-17,
+          "x_qe_energy_total_accuracy_estimate_iteration": 2.256669264384647e-21,
+          "energy": {
+            "total": {
+              "value": -7.497480218843793e-17
+            }
+          },
+          "x_qe_section_scf_diagonalization": [
+            {
+              "m_def": "electronicparsers.quantumespresso.metainfo.quantum_espresso.x_qe_section_scf_diagonalization",
+              "x_qe_scf_diagonalization_algorithm": "davidson",
+              "x_qe_scf_diagonalization_ethr": 8.33e-05,
+              "x_qe_scf_diagonalization_iteration_avg": 2.0
+            }
+          ]
+        },
+        {
+          "time_calculation": 0.3999999999999999,
+          "time_physical": 2.9,
+          "x_qe_iteration_number": 5,
+          "x_qe_iteration_ecutwfc": 5.449680902757472e-17,
+          "x_qe_iteration_beta": 0.7,
+          "x_qe_iteration_charge_negative_up": 0.06606,
+          "x_qe_iteration_charge_negative_down": 0.0,
+          "x_qe_energy_total_harris_foulkes_estimate_iteration": -7.497491163982917e-17,
+          "x_qe_energy_total_accuracy_estimate_iteration": 2.9905668921971906e-22,
+          "energy": {
+            "total": {
+              "value": -7.497480375794603e-17
+            }
+          },
+          "x_qe_section_scf_diagonalization": [
+            {
+              "m_def": "electronicparsers.quantumespresso.metainfo.quantum_espresso.x_qe_section_scf_diagonalization",
+              "x_qe_scf_diagonalization_algorithm": "davidson",
+              "x_qe_scf_diagonalization_ethr": 1.29e-05,
+              "x_qe_scf_diagonalization_iteration_avg": 1.0
+            }
+          ]
+        },
+        {
+          "time_calculation": 0.5,
+          "time_physical": 3.4,
+          "x_qe_iteration_number": 6,
+          "x_qe_iteration_ecutwfc": 5.449680902757472e-17,
+          "x_qe_iteration_beta": 0.7,
+          "x_qe_iteration_charge_negative_up": 0.06634,
+          "x_qe_iteration_charge_negative_down": 0.0,
+          "x_qe_energy_total_harris_foulkes_estimate_iteration": -7.497484410738343e-17,
+          "x_qe_energy_total_accuracy_estimate_iteration": 6.997390279140595e-24,
+          "energy": {
+            "total": {
+              "value": -7.497484299564852e-17
+            }
+          },
+          "x_qe_section_scf_diagonalization": [
+            {
+              "m_def": "electronicparsers.quantumespresso.metainfo.quantum_espresso.x_qe_section_scf_diagonalization",
+              "x_qe_scf_diagonalization_algorithm": "davidson",
+              "x_qe_scf_diagonalization_ethr": 1.71e-06,
+              "x_qe_scf_diagonalization_iteration_avg": 2.0
+            }
+          ]
+        },
+        {
+          "time_calculation": 0.3999999999999999,
+          "time_physical": 3.8,
+          "x_qe_iteration_number": 7,
+          "x_qe_iteration_ecutwfc": 5.449680902757472e-17,
+          "x_qe_iteration_beta": 0.7,
+          "x_qe_iteration_charge_negative_up": 0.06629,
+          "x_qe_iteration_charge_negative_down": 0.0,
+          "x_qe_energy_total_harris_foulkes_estimate_iteration": -7.4974844456163e-17,
+          "x_qe_energy_total_accuracy_estimate_iteration": 3.9019715263743496e-24,
+          "energy": {
+            "total": {
+              "value": -7.497484290845364e-17
+            }
+          },
+          "x_qe_section_scf_diagonalization": [
+            {
+              "m_def": "electronicparsers.quantumespresso.metainfo.quantum_espresso.x_qe_section_scf_diagonalization",
+              "x_qe_scf_diagonalization_algorithm": "davidson",
+              "x_qe_scf_diagonalization_ethr": 4.01e-08,
+              "x_qe_scf_diagonalization_iteration_avg": 2.0
+            }
+          ]
+        },
+        {
+          "time_calculation": 0.40000000000000036,
+          "time_physical": 4.2,
+          "x_qe_iteration_number": 8,
+          "x_qe_iteration_ecutwfc": 5.449680902757472e-17,
+          "x_qe_iteration_beta": 0.7,
+          "x_qe_iteration_charge_negative_up": 0.0663,
+          "x_qe_iteration_charge_negative_down": 0.0,
+          "energy": {},
+          "x_qe_section_scf_diagonalization": [
+            {
+              "m_def": "electronicparsers.quantumespresso.metainfo.quantum_espresso.x_qe_section_scf_diagonalization",
+              "x_qe_scf_diagonalization_algorithm": "davidson",
+              "x_qe_scf_diagonalization_ethr": 2.23e-08,
+              "x_qe_scf_diagonalization_iteration_avg": 1.0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
