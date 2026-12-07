@@ -18,7 +18,7 @@ Determine which additional context metadata could be added.
  - SMILES: to simplify interoperability.
  - Custom name: use lab/group naming conventions.
  - Description: text description of the system(s) being generated and their purpose.
- - Hihlight used: Allow creating list/table of used results for linking to published results (InChI + Smiles + file name).
+ - Highlight used: Allow creating list/table of used results for linking to published results (InChI + Smiles + file name).
  - Researcher(s) name: name the user(s) that run the simulations and selected which data to publish.
  
 These issues are actively being discussed for the DFT Data working group of the UK Calalysis Data Repository.
